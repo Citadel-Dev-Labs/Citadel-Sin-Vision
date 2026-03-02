@@ -1,0 +1,10 @@
+# Citadel-Sin-Vision Build Artifacts
+build/
+*.so
+*.pyd
+*.c
+__pycache__/
+models/
+output/
+history/
+config.json
